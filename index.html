@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentación Interactiva: Comunicación Emprendedores Digitales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <nav id="sidebar">
+        <div class="sidebar-header">
+            <h3>Certus Report</h3>
+        </div>
+        <ul>
+            <li><a href="#inicio" data-slide="0">🚀 Introducción</a></li>
+            <li><a href="#datos-generales" data-slide="1">📊 Datos Generales</a></li> 
+            <li><a href="#integrantes" data-slide="2">👥 Integrantes</a></li> 
+            <li><a href="#tema1" data-slide="3">🗣️ Credibilidad Verbal</a></li>
+            <li><a href="#tema2" data-slide="4">📘 Persuasión (Storytelling)</a></li>
+            <li><a href="#tema3" data-slide="5">✍️ Profesionalismo Escrito</a></li>
+            <li><a href="#tema4" data-slide="6">📲 Formalidad Digital</a></li>
+            <li><a href="#tema5" data-slide="7">👁️ Conexión No Verbal</a></li>
+            <li><a href="#cierre" data-slide="8">✅ Cierre</a></li>
+            <li><a href="#fuentes" data-slide="9">🔗 Fuentes</a></li>
+            </ul>
+    </nav>
+
+    <main id="presentation-container">
+        
+        <section id="inicio" class="slide active">
+            <img src="logo_certus.png" alt="Logo Instituto Certus" class="logo-certus bounce-in"> 
+            
+            <h1>Cómo se comunican los emprendedores digitales</h1>
+            <p class="subtitle">Informe de Resultados de la Encuesta</p>
+            
+            <p class="slide-description">Objetivo: Analizar y comprender las prácticas, herramientas y percepciones de comunicación utilizadas por los emprendedores digitales.</p>
+            <button class="cta-button" onclick="changeSlide(1)">Ver Datos Generales</button>
+        </section>
+
+        <section id="datos-generales" class="slide">
+            <h2>📊 Datos Generales de la Encuesta</h2>
+            <div class="card animated-fade-in">
+                <p><strong>Nombre de la Encuesta:</strong> Cómo usan la comunicación las personas en el ámbito digital.</p>
+                <p><strong>Medio de Recolección:</strong> Google Forms</p>
+                <p><strong>Cantidad de Encuestados:</strong> <span class="highlight-number">28</span></p>
+                <h4 class="mt-20">Características de los encuestados:</h4>
+                <ul class="list-styled">
+                    <li>Audiencia predominantemente juvenil, con un 64,3% en el rango de 18 a 24 años.</li>
+                    <li>Participación mayoritariamente masculina (53,6%), con una representación femenina cercana (46,4%).</li>
+                </ul>
+                <a href="https://docs.google.com/spreadsheets/d/1vl0NzLvEq82FZJO_7DvVTpoLvX_wNj1e7KPIA8XgayY/edit?usp=sharing" target="_blank" class="link-data">
+                    Ir a la Fuente de Datos Crudos (Google Sheets) 🔗
+                </a>
+            </div>
+            <button class="cta-button" onclick="changeSlide(2)">Siguiente: Integrantes</button>
+        </section>
+
+
+        <section id="integrantes" class="slide">
+            <h2>👥 Autores y Docente</h2>
+            
+            <div class="card animated-fade-in">
+                <p class="integrantes-title">Informe realizado por:</p>
+                <ul class="list-names">
+                    <li>Manuel Jesús Meza Llashaj</li>
+                    <li>Carlos Manuel Duque Villanueva</li>
+                </ul>
+                <hr class="separator">
+                <p class="unit-name">Unidad Didáctica: Comunicación y Gestión de la Información</p>
+                <p class="teacher-name">Docente: Davila Cabrera Aldo Martin</p>
+            </div>
+            
+            <button class="cta-button" onclick="changeSlide(3)">Ver Hallazgos Clave (Pilar 1)</button>
+        </section>
+
+
+        <section id="tema1" class="slide">
+            <h2>Pilar 1: Credibilidad Verbal (Voz y Ritmo)</h2>
+            <p class="question">Pregunta: ¿Crees que tener una voz clara y con buen ritmo ayuda a que la gente confíe en tus videos o Lives?</p>
+            
+            <img src="grafico1_credibilidad.png" alt="Gráfico 1: Credibilidad verbal por rango de edad" class="chart-image" onclick="toggleZoom(this)">
+            
+            <div class="analysis-buttons-container animated-fade-in">
+                <button class="analysis-button" data-type="explanation" data-slide="3" onclick="openAnalysis(this)">
+                    <span>📈 Explicación del Gráfico</span>
+                </button>
+                <button class="analysis-button" data-type="interpretation" data-slide="3" onclick="openAnalysis(this)">
+                    <span>🧐 Interpretación</span>
+                </button>
+                <button class="analysis-button primary-btn" data-type="conclusion" data-slide="3" onclick="openAnalysis(this)">
+                    <span>✅ Conclusión</span>
+                </button>
+            </div>
+            
+            <button class="cta-button" onclick="changeSlide(4)">Siguiente: Storytelling</button>
+        </section>
+
+        <section id="tema2" class="slide">
+            <h2>Pilar 2: Habilidades de Persuasión (Storytelling)</h2>
+            <p class="question">Pregunta: ¿Qué tan útil es contar historias (storytelling) para que la gente recuerde y le guste tu marca?</p>
+            
+            <img src="grafico2_storytelling.png" alt="Gráfico 2: Utilidad del storytelling por rango de edad" class="chart-image" onclick="toggleZoom(this)">
+            
+            <div class="analysis-buttons-container animated-fade-in">
+                <button class="analysis-button" data-type="explanation" data-slide="4" onclick="openAnalysis(this)">
+                    <span>📈 Explicación del Gráfico</span>
+                </button>
+                <button class="analysis-button" data-type="interpretation" data-slide="4" onclick="openAnalysis(this)">
+                    <span>🧐 Interpretación</span>
+                </button>
+                <button class="analysis-button primary-btn" data-type="conclusion" data-slide="4" onclick="openAnalysis(this)">
+                    <span>✅ Conclusión</span>
+                </button>
+            </div>
+            
+            <button class="cta-button" onclick="changeSlide(5)">Siguiente: Profesionalismo Escrito</button>
+        </section>
+
+        <section id="tema3" class="slide">
+            <h2>Pilar 3: Profesionalismo (Ortografía en Textos de Venta)</h2>
+            <p class="question">Pregunta: ¿Qué tan importante es para ti revisar la ortografía de tus textos de venta antes de publicarlos?</p>
+            
+            <img src="grafico3_ortografia.png" alt="Gráfico 3: Importancia de la ortografía en textos de venta por género" class="chart-image" onclick="toggleZoom(this)">
+            
+            <div class="analysis-buttons-container animated-fade-in">
+                <button class="analysis-button" data-type="explanation" data-slide="5" onclick="openAnalysis(this)">
+                    <span>📈 Explicación del Gráfico</span>
+                </button>
+                <button class="analysis-button" data-type="interpretation" data-slide="5" onclick="openAnalysis(this)">
+                    <span>🧐 Interpretación</span>
+                </button>
+                <button class="analysis-button primary-btn" data-type="conclusion" data-slide="5" onclick="openAnalysis(this)">
+                    <span>✅ Conclusión</span>
+                </button>
+            </div>
+            
+            <button class="cta-button" onclick="changeSlide(6)">Siguiente: Formalidad Digital</button>
+        </section>
+
+         <section id="tema4" class="slide">
+            <h2>Pilar 4: Herramientas Digitales (La Inmediatez Gana)</h2>
+            <p class="question">Pregunta: ¿Usas WhatsApp o mensajes directos para hablar de cosas importantes que deberían ir por correo formal?</p>
+            
+            <img src="grafico4_mensajeria.png" alt="Gráfico 4: Uso de mensajería informal para asuntos importantes por rango de edad" class="chart-image" onclick="toggleZoom(this)">
+            
+            <div class="analysis-buttons-container animated-fade-in">
+                <button class="analysis-button" data-type="explanation" data-slide="6" onclick="openAnalysis(this)">
+                    <span>📈 Explicación del Gráfico</span>
+                </button>
+                <button class="analysis-button" data-type="interpretation" data-slide="6" onclick="openAnalysis(this)">
+                    <span>🧐 Interpretación</span>
+                </button>
+                <button class="analysis-button primary-btn" data-type="conclusion" data-slide="6" onclick="openAnalysis(this)">
+                    <span>✅ Conclusión</span>
+                </button>
+            </div>
+            
+            <button class="cta-button" onclick="changeSlide(7)">Siguiente: Conexión No Verbal</button>
+        </section>
+
+         <section id="tema5" class="slide">
+            <h2>Pilar 5: Conexión No Verbal (Mirada a Cámara)</h2>
+            <p class="question">Pregunta: ¿Mirar directamente a la cámara hace que te sientas más sincero con tu público?</p>
+            
+            <img src="grafico5_sinceridad.png" alt="Gráfico 5: Percepción de sinceridad en cámara por rango de edad" class="chart-image" onclick="toggleZoom(this)">
+            
+            <div class="analysis-buttons-container animated-fade-in">
+                <button class="analysis-button" data-type="explanation" data-slide="7" onclick="openAnalysis(this)">
+                    <span>📈 Explicación del Gráfico</span>
+                </button>
+                <button class="analysis-button" data-type="interpretation" data-slide="7" onclick="openAnalysis(this)">
+                    <span>🧐 Interpretación</span>
+                </button>
+                <button class="analysis-button primary-btn" data-type="conclusion" data-slide="7" onclick="openAnalysis(this)">
+                    <span>✅ Conclusión</span>
+                </button>
+            </div>
+            
+            <button class="cta-button" onclick="changeSlide(8)">Ver Cierre</button>
+        </section>
+
+        <section id="cierre" class="slide">
+            <h1>¡Gracias por su atención! 🎉</h1>
+            <p class="subtitle">Los invitamos a continuar con la Investigación.</p>
+            
+            <button class="cta-button" onclick="changeSlide(9)">Ver Fuentes</button>
+        </section>
+
+        <section id="fuentes" class="slide">
+            <h2>🔗 Fuentes de la Investigación</h2>
+            <p class="slide-description">Estos son los enlaces directos a los recursos utilizados para este informe:</p>
+            <div class="links-container">
+                
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSdOgy9karxZM29t8P_usfAfdBrU_yz9bdDy1RsbeBE7OquhDQ/viewform?usp=header" target="_blank" class="button-link">
+                    <button class="cta-button blue-button">
+                        <span class="icon">📝</span> Encuesta Original (Google Forms)
+                    </button>
+                </a>
+
+                <a href="https://docs.google.com/spreadsheets/d/1vl0NzLvEq82FZJO_7DvVTpoLvX_wNj1e7KPIA8XgayY/edit?usp=sharing" target="_blank" class="button-link">
+                    <button class="cta-button green-button">
+                        <span class="icon">📊</span> Datos Crudos (Google Sheets)
+                    </button>
+                </a>
+            </div>
+        </section>
+        </main>
+
+    <div id="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <div id="zoom-overlay" onclick="toggleZoom(null)">
+        <img id="zoomed-image" src="" alt="Gráfico ampliado">
+        <span class="close-button">X</span>
+    </div>
+
+    <div id="analysis-modal" onclick="closeAnalysis()">
+        <div class="analysis-content-box" onclick="event.stopPropagation()">
+            <h3 id="modal-title"></h3>
+            <div id="modal-text-content"></div>
+            <button id="modal-close-button" onclick="closeAnalysis()">
+                <span class="icon">◀️</span> Volver al Gráfico
+            </button>
+        </div>
+    </div>
+    
+    <canvas id="drawing-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
